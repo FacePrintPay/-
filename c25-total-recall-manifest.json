@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/-",
+  "stack": [
+    ".html(5)",
+    ".json(4)",
+    ".md(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `FacePrintPay/-` \u2022 License: `Apache-2.0",
+  "file_count": 28,
+  "gh_pages_url": "https://faceprintpay.github.io/-/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/BUILD_MANIFEST.json",
+    "recovered://ALL-FILES/INCIDENT_REPORT.md",
+    "recovered://ALL-FILES/INDEX.md",
+    "recovered://ALL-FILES/README.md",
+    "recovered://ALL-FILES/app.js",
+    "recovered://ALL-FILES/app.py",
+    "recovered://ALL-FILES/deploy.sh",
+    "recovered://ALL-FILES/entrypoint_chain.sh",
+    "recovered://ALL-FILES/package-lock.json",
+    "recovered://ALL-FILES/package.json"
+  ],
+  "synced_at": "2026-12-21T21:15:19.931780"
+}
